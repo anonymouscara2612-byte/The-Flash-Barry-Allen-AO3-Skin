@@ -838,7 +838,7 @@ li.added.tag {
 ul.tags li a:before {
   content: " 🔬   ";
   color: transparent !important;
-  text-shadow: 0 0 0 #E0D9C3;
+  text-shadow: 0 0 0 #DBD4BD;
 }
 
 ul.tags li a:hover::before {
